@@ -1,0 +1,1 @@
+document.write("\n Desde el archivo externo");
