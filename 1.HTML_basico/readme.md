@@ -24,6 +24,7 @@ En [📄 Plan de estudios](1.Proyecto_Plan_De_Estudios/plan_de_estudios.html) en
 - [📄 Ejemplo de `id`](7.Fundamentos_HTML/id.html): identifica elementos con `id` y observa cómo seleccionarlos desde CSS.
 - [📄 Ejemplo de `class`](7.Fundamentos_HTML/class.html): aplica clases reutilizables para dar estilo a varios elementos. Usa la hoja de estilos [styles.css](css/styles.css).
 - [📄 Entidades HTML](7.Fundamentos_HTML/entidades.html): muestra cómo escribir caracteres reservados, como `<` y `>`, usando referencias con nombre, numéricas y hexadecimales.
+- [📄 Ejemplo de `script`](7.Fundamentos_HTML/script.html): muestra cómo ejecutar JavaScript dentro del HTML y cómo cargar un archivo externo, [ejemplo.js](js/ejemplo.js).
 - [🖼️ Imagen de ejemplo](imagenes/cats.jpg): recurso local usado en algunos ejemplos.
 
 ### 3. Construye el proyecto de fotos de gatos
