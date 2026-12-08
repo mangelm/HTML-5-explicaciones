@@ -53,7 +53,12 @@ En [📚 Proyecto de librería](8.Proyecto_Libreria/libreria.html) verás una p�
 
 ### 6. Añade una metadescripción para SEO
 
-En [🔎 Ejemplo de metadescripción](9.SEO/descripcion.html) aprenderás a resumir el contenido de una página con `<meta name="description" content="...">`, una descripción que los buscadores pueden usar en sus resultados.
+En [🔎 Ejemplo de metadescripción](9.SEO/descripcion.html) aprenderás a incluir este metadato dentro de `<head>` para resumir el contenido de la página:
+
+- `name="description"` indica que se trata de la descripción de la página.
+- `content="..."` contiene el texto que resume su contenido y que los buscadores pueden usar en sus resultados.
+
+La estructura básica es `<meta name="description" content="Resumen de la página">`.
 
 ### 7. Revisa la plantilla y la codificación
 
