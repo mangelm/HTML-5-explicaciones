@@ -14,7 +14,7 @@ Un recorrido práctico por los fundamentos de HTML, con ejemplos y ejercicios pa
 
 | # | Tema | Qué encontrarás |
 |---|---|---|
-| 01 | [HTML básico](1.HTML_basico/readme.md) | Estructura, elementos, atributos y ejercicios para empezar. |
+| 01 | [HTML básico](1.HTML_basico/readme.md) | Estructura, elementos, atributos, ejercicios y proyectos prácticos; incluye un [ejemplo de metadescripción para SEO](1.HTML_basico/9.SEO/descripcion.html). |
 | 02 | HTML semántico | Organización del contenido con significado. |
 | 03 | Formularios y tablas | Recopilación y presentación de información. |
 | 04 | Accesibilidad | Contenido más claro y usable para todas las personas. |
