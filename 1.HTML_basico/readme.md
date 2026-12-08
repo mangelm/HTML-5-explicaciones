@@ -51,13 +51,17 @@ Intenta completar el ejercicio antes de consultar la solución.
 
 En [📚 Proyecto de librería](8.Proyecto_Libreria/libreria.html) verás una página con tarjetas para dos libros y botones de compra y carrito. Practica cómo agrupar elementos con `div` y distinguirlos mediante clases e identificadores.
 
-### 6. Revisa la plantilla y la codificación
+### 6. Añade una metadescripción para SEO
+
+En [🔎 Ejemplo de metadescripción](9.SEO/descripcion.html) aprenderás a resumir el contenido de una página con `<meta name="description" content="...">`, una descripción que los buscadores pueden usar en sus resultados.
+
+### 7. Revisa la plantilla y la codificación
 
 - [📄 Plantilla HTML](4.Plantilla_html/plantilla.html): estructura básica de un documento HTML.
 - [📄 Explicación de la plantilla](4.Plantilla_html/explicacion_plantilla.html): función de las etiquetas y metadatos principales.
 - [📄 Codificación UTF-8](4.Plantilla_html/codificacion_utf8.html): ejemplos de acentos y caracteres especiales en el documento.
 
-### 7. Encuentra y corrige errores
+### 8. Encuentra y corrige errores
 
 En [📂 Depurar (debug)](2.Depurar(debug)) hay dos ejercicios. Intenta resolverlos antes de abrir las soluciones.
 
