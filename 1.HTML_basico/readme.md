@@ -60,6 +60,8 @@ En [🔎 Ejemplo de metadescripción](9.SEO/descripcion.html) aprenderás a incl
 
 La estructura básica es `<meta name="description" content="Resumen de la página">`.
 
+También puedes definir cómo se presenta una página al compartirla en redes sociales. En [🔗 Ejemplo de propiedades Open Graph](9.SEO/property.html) verás `og:title`, `og:type`, `og:image` y `og:url`.
+
 ### 7. Revisa la plantilla y la codificación
 
 - [📄 Plantilla HTML](4.Plantilla_html/plantilla.html): estructura básica de un documento HTML.
