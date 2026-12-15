@@ -62,13 +62,23 @@ La estructura básica es `<meta name="description" content="Resumen de la págin
 
 También puedes definir cómo se presenta una página al compartirla en redes sociales. En [🔗 Ejemplo de propiedades Open Graph](9.SEO/property.html) verás `og:title`, `og:type`, `og:image` y `og:url`.
 
-### 7. Revisa la plantilla y la codificación
+### 7. Crea una página de agencia de viajes
+
+En este ejercicio crearás una página para una agencia de viajes por Italia. Practicarás metadatos para SEO, encabezados, enlaces y listas, además de presentar itinerarios con imágenes, texto alternativo y pies de foto.
+
+- [✍️ Ejercicio: crea la página de la agencia](10.Proyecto_Agencia_Viajes/agencia.html)
+- [✅ Solución completa](10.Proyecto_Agencia_Viajes/agencia_solucion.html)
+- [🖼️ Imágenes de los itinerarios](imagenes/colosseo.jpg), [Alpes](imagenes/alps.jpg) y [costa](imagenes/sea.jpg)
+
+Intenta completar el ejercicio antes de consultar la solución.
+
+### 8. Revisa la plantilla y la codificación
 
 - [📄 Plantilla HTML](4.Plantilla_html/plantilla.html): estructura básica de un documento HTML.
 - [📄 Explicación de la plantilla](4.Plantilla_html/explicacion_plantilla.html): función de las etiquetas y metadatos principales.
 - [📄 Codificación UTF-8](4.Plantilla_html/codificacion_utf8.html): ejemplos de acentos y caracteres especiales en el documento.
 
-### 8. Encuentra y corrige errores
+### 9. Encuentra y corrige errores
 
 En [📂 Depurar (debug)](2.Depurar(debug)) hay dos ejercicios. Intenta resolverlos antes de abrir las soluciones.
 
