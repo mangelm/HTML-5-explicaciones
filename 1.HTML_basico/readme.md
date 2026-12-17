@@ -25,6 +25,8 @@ En [📄 Plan de estudios](1.Proyecto_Plan_De_Estudios/plan_de_estudios.html) en
 - [📄 Ejemplo de `class`](7.Fundamentos_HTML/class.html): aplica clases reutilizables para dar estilo a varios elementos. Usa la hoja de estilos [styles.css](css/styles.css).
 - [📄 Entidades HTML](7.Fundamentos_HTML/entidades.html): muestra cómo escribir caracteres reservados, como `<` y `>`, usando referencias con nombre, numéricas y hexadecimales.
 - [📄 Ejemplo de `script`](7.Fundamentos_HTML/script.html): muestra cómo ejecutar JavaScript dentro del HTML y cómo cargar un archivo externo, [ejemplo.js](js/ejemplo.js).
+- [🔊 Audio y video](11.Elemento_Audio_Video/auvi.html): practica los elementos `<audio>` y `<video>`, sus controles, la reproducción en bucle y silenciada, varias fuentes de audio y la imagen de portada de un video.
+- [🎵 Audios de ejemplo](Audios/): archivos locales usados en los ejemplos de audio.
 - [🖼️ Imagen de ejemplo](imagenes/cats.jpg): recurso local usado en algunos ejemplos.
 
 ### 3. Construye el proyecto de fotos de gatos
