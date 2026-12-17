@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Audio y Video</title>
+</head>
+    <body>
+        <h1>Audio y Video</h1>
+
+        <h2>Audio con controles</h2>
+
+        <!-- sin el atributo controls  -->
+        <audio src="../Audios/musica.mp3"></audio>
+
+        <!-- con el atributo controls -->
+        <audio src="../Audios/musica.mp3" controls></audio>
+
+        <h2>Audio en Bucle</h2>
+        <audio src="../Audios/musica2.mp3" loop controls></audio>
+
+        <h2>Audio muteado</h2>
+        <audio src="../Audios/musica2.mp3" loop controls muted></audio>
+
+        <h2>Audio con varias fuentes</h2>
+        <audio controls>
+        
+            <source src="audio.ogg" type="audio/ogg" />
+        
+            <source src="audio.wav" type="audio/wav" />
+        
+            <source src="audio.mp3" type="audio/mpeg" />
+        </audio>
+        
+        <h2>Video con controles</h2>
+        <video
+            src="https://archive.org/download/BigBuckBunny_124/Content/big_buck_bunny_720p_surround.mp4"
+            loop
+            controls
+            muted
+            width="400"
+        >
+        </video>
+
+        <h2>Video con Poster</h2>
+        <video
+            src="https://archive.org/download/BigBuckBunny_124/Content/big_buck_bunny_720p_surround.mp4"
+            loop
+            controls
+            muted
+            poster="https://peach.blender.org/wp-content/uploads/title_anouncement.jpg?x11217"
+            width="400"
+        >
+        </video>
+    </body>
+</html>
