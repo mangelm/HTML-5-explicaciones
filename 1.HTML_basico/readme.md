@@ -74,13 +74,17 @@ En este ejercicio crearás una página para una agencia de viajes por Italia. Pr
 
 Intenta completar el ejercicio antes de consultar la solución.
 
-### 8. Revisa la plantilla y la codificación
+### 8. Crea un reproductor de audio
+
+En [🎵 Proyecto de reproductor de audio](12.Proyecto_Reproductor_Audio/reproductor_audio.html) encontrarás una página con tres canciones y sus controles de reproducción. Practica los atributos `controls`, `loop` y `muted` del elemento `<audio>`.
+
+### 9. Revisa la plantilla y la codificación
 
 - [📄 Plantilla HTML](4.Plantilla_html/plantilla.html): estructura básica de un documento HTML.
 - [📄 Explicación de la plantilla](4.Plantilla_html/explicacion_plantilla.html): función de las etiquetas y metadatos principales.
 - [📄 Codificación UTF-8](4.Plantilla_html/codificacion_utf8.html): ejemplos de acentos y caracteres especiales en el documento.
 
-### 9. Encuentra y corrige errores
+### 10. Encuentra y corrige errores
 
 En [📂 Depurar (debug)](2.Depurar(debug)) hay dos ejercicios. Intenta resolverlos antes de abrir las soluciones.
 
